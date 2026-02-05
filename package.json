@@ -1,0 +1,21 @@
+{
+  "name": "codex-insights",
+  "version": "1.0.0",
+  "description": "Generate usage insights from Codex CLI sessions",
+  "type": "module",
+  "scripts": {
+    "insights": "tsx src/index.ts",
+    "build": "tsc"
+  },
+  "bin": {
+    "codex-insights": "./src/index.ts"
+  },
+  "dependencies": {
+    "glob": "^11.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
