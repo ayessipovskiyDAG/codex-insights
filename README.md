@@ -24,23 +24,23 @@ Scans all your Codex sessions, extracts structured facets via LLM, aggregates st
 ```bash
 git clone https://github.com/bigx333/codex-insights.git
 cd codex-insights
-npm install
+pnpm install
 ```
 
 ## Usage
 
 ```bash
 # Generate full report
-npm run insights
+pnpm insights
 
 # Dry run — parse sessions and show stats without LLM calls
-npm run insights -- --dry-run
+pnpm insights --dry-run
 
 # Limit to N most recent sessions
-npm run insights -- --limit 50
+pnpm insights --limit 50
 
 # Use a different model (default: gpt-5.2)
-CODEX_INSIGHTS_MODEL=gpt-4.1-mini npm run insights
+CODEX_INSIGHTS_MODEL=gpt-4.1-mini pnpm insights
 ```
 
 The report will be generated at `~/.codex/usage-data/report.html`. Open it in a browser.
@@ -72,7 +72,7 @@ Warmup/minimal sessions are excluded from aggregated stats.
 Facets are cached per session in `~/.codex/usage-data/facets/<session_id>.json`. Delete the cache dir to force re-extraction:
 
 ```bash
-rm -rf ~/.codex/usage-data/facets/
+rm -rf ~/.codex/usage-data/facets
 ```
 
 ## Report Sections
