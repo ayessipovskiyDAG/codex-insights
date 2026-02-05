@@ -7,8 +7,8 @@ import { runAnalysis } from "./analysis.js";
 import { generateReport } from "./report.js";
 import type { ParsedSession } from "./types.js";
 
-const MIN_USER_MESSAGES = 2;
-const MIN_DURATION_MINUTES = 1;
+const MIN_USER_MESSAGES = 3;
+const MIN_DURATION_MINUTES = 10;
 
 function parseArgs() {
   const args = process.argv.slice(2);
