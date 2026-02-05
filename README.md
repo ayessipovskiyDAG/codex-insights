@@ -62,8 +62,8 @@ The report will be generated at `~/.codex/usage-data/report.html`. Open it in a 
 ## Session Filtering
 
 Sessions must have:
-- ≥ 2 user messages
-- ≥ 1 minute duration
+- ≥ 3 user messages
+- ≥ 10 minutes duration
 
 Warmup/minimal sessions are excluded from aggregated stats.
 
